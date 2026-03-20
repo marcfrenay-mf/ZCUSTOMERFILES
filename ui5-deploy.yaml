@@ -20,7 +20,7 @@ builder:
         app:
           name: ZCUSTFILES
           description: PCC customer files
-          package: ZHR_PCC_FIORI
+          package: ZHR_PCC
           transport: G5JK900070
         exclude:
           - /test/
